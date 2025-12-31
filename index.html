@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Y-Safety - Autonomous Safety Monitoring System</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+  <div class="nav-container">
+    <a href="#" class="nav-logo">
+      <img src="logo.png" alt="Y-Safety">
+      <span>Y-Safety</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features">Features</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#prototype">Demo</a></li>
+      <li><a href="#technology">Technology</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>
+    <span class="hero-brand">Y-Safety?</span>
+    <span class="hero-tagline">Because every woman deserves to feel&nbsp;safe.</span>
+  </h1>
+  <p class="subtitle">Autonomous monitoring that detects emergencies before they&nbsp;happen</p>
+  <p>Y-Safety uses advanced AI and multi-sensor fusion to provide 24/7 health and safety monitoring, automatically alerting emergency services when dangerous situations are&nbsp;detected.</p>
+  <div class="cta-buttons">
+    <a href="#prototype" class="btn btn-primary">Try Live Demo</a>
+    <a href="#contact" class="btn btn-secondary">Get Early Access</a>
+  </div>
+</section>
+
+<!-- Stats Section -->
+<div class="stats">
+  <div class="stats-grid">
+    <div class="stat-item">
+      <h3>98.7%</h3>
+      <p>Detection Accuracy</p>
+    </div>
+    <div class="stat-item">
+      <h3>&lt;45s</h3>
+      <p>Average Response Time</p>
+    </div>
+    <div class="stat-item">
+      <h3>24/7</h3>
+      <p>Continuous Monitoring</p>
+    </div>
+    <div class="stat-item">
+      <h3>5+</h3>
+      <p>Integrated Sensors</p>
+    </div>
+  </div>
+</div>
+
+<!-- Features Section -->
+<section id="features">
+  <h2>Why Y-Safety?</h2>
+  <p class="section-subtitle">Cutting-edge technology meets compassionate&nbsp;care</p>
+  
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">🛡️</div>
+      <h3>Proactive Detection</h3>
+      <p>AI algorithms analyze patterns to predict and detect emergencies before they escalate, providing critical early warning.</p>
+    </div>
+    
+    <div class="feature-card">
+      <div class="feature-icon">🤖</div>
+      <h3>Autonomous Operation</h3>
+      <p>No user intervention required. The system works silently in the background, monitoring vital signs and environmental factors.</p>
+    </div>
+    
+    <div class="feature-card">
+      <div class="feature-icon">⚡</div>
+      <h3>Instant Alerts</h3>
+      <p>When danger is detected, emergency contacts and services are notified immediately with precise location and health data.</p>
+    </div>
+    
+    <div class="feature-card">
+      <div class="feature-icon">📊</div>
+      <h3>Multi-Sensor Fusion</h3>
+      <p>Combines heart rate, temperature, motion, location, and environmental data for comprehensive situational awareness.</p>
+    </div>
+    
+    <div class="feature-card">
+      <div class="feature-icon">🔒</div>
+      <h3>Privacy First</h3>
+      <p>All data is encrypted end-to-end. You control who has access to your health information and monitoring status.</p>
+    </div>
+    
+    <div class="feature-card">
+      <div class="feature-icon">🌐</div>
+      <h3>Cloud-Connected</h3>
+      <p>Access your health dashboard from anywhere. Family members can opt-in to receive status updates and alerts.</p>
+    </div>
+  </div>
+</section>
+
+<!-- How It Works -->
+<section id="how" class="how-it-works">
+  <h2>How It Works</h2>
+  <p class="section-subtitle">Simple technology, life-saving&nbsp;results</p>
+  
+  <div class="steps">
+    <div class="step">
+      <div class="step-number">1</div>
+      <h3>Wear the Device</h3>
+      <p>Lightweight wearable with integrated sensors monitors your vital signs continuously throughout the day.</p>
+    </div>
+    
+    <div class="step">
+      <div class="step-number">2</div>
+      <h3>AI Analyzes Data</h3>
+      <p>Machine learning algorithms process sensor data in real-time, learning your normal patterns and detecting anomalies.</p>
+    </div>
+    
+    <div class="step">
+      <div class="step-number">3</div>
+      <h3>Smart Escalation</h3>
+      <p>When risk is detected, the system gives you time to respond. No response? Emergency services are contacted automatically.</p>
+    </div>
+    
+    <div class="step">
+      <div class="step-number">4</div>
+      <h3>Help Arrives</h3>
+      <p>Responders receive your location, medical history, and current vital signs before they even arrive at the scene.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Prototype Demo -->
+<section id="prototype" class="prototype">
+  <h2>Interactive Prototype</h2>
+  <p class="section-subtitle">Experience the Y-Safety detection algorithm in&nbsp;action</p>
+  
+  <div class="prototype-container">
+    <div class="prototype-grid">
+      
+      <div class="prototype-card">
+        <h3>Simulated Sensor Input</h3>
+        
+        <label>Heart Rate (bpm)</label>
+        <input id="hr" type="number" value="84">
+        <div class="input-hint">Normal: 60-100 bpm</div>
+
+        <label>Body Temperature (°C)</label>
+        <input id="temp" type="number" step="0.1" value="37.0">
+        <div class="input-hint">Normal: 36.5-37.5°C</div>
+
+        <label>Motion Intensity (0–10)</label>
+        <input id="motion" type="number" min="0" max="10" value="2">
+        <div class="input-hint">0=Still, 10=Running</div>
+
+        <label>Time of Day (0–23)</label>
+        <input id="time" type="number" min="0" max="23" value="14">
+        <div class="input-hint">Hour in 24h format</div>
+
+        <label>User Alone?</label>
+        <select id="alone">
+          <option value="no">No</option>
+          <option value="yes">Yes</option>
+        </select>
+
+        <div class="button-group">
+          <button class="prototype-btn prototype-btn-primary" id="evalBtn">Detect & Evaluate</button>
+          <button class="prototype-btn prototype-btn-secondary" id="resetBtn">Reset</button>
+        </div>
+
+        <div class="notice">
+          This is a simulation for demonstration purposes. In the production version, all sensor data will be automatically detected and transmitted in real-time without manual input.
+        </div>
+      </div>
+
+      <div class="prototype-card">
+        <h3>System Evaluation</h3>
+        <div id="status" class="status normal">AWAITING DATA</div>
+        <div id="score" class="score">Risk Score: — / 100</div>
+        <ul id="reasons">
+          <li>Click "Detect & Evaluate" to begin analysis</li>
+        </ul>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- Technology -->
+<section id="technology">
+  <h2>Advanced Technology Stack</h2>
+  <p class="section-subtitle">Built on proven, reliable&nbsp;components</p>
+  
+  <div class="tech-grid">
+    <div class="tech-item">
+      <div style="font-size: 36px;">❤️</div>
+      <h4>PPG Heart Sensor</h4>
+      <p>Medical-grade photoplethysmography for accurate heart rate monitoring</p>
+    </div>
+    
+    <div class="tech-item">
+      <div style="font-size: 36px;">🌡️</div>
+      <h4>Temperature Sensor</h4>
+      <p>Continuous body temperature tracking with ±0.1°C precision</p>
+    </div>
+    
+    <div class="tech-item">
+      <div style="font-size: 36px;">📍</div>
+      <h4>GPS + IMU</h4>
+      <p>9-axis motion tracking and precise location services</p>
+    </div>
+    
+    <div class="tech-item">
+      <div style="font-size: 36px;">🧠</div>
+      <h4>Edge AI Processor</h4>
+      <p>On-device machine learning for instant threat detection</p>
+    </div>
+    
+    <div class="tech-item">
+      <div style="font-size: 36px;">📡</div>
+      <h4>LTE-M Connectivity</h4>
+      <p>Low-power cellular for reliable cloud sync and alerts</p>
+    </div>
+    
+    <div class="tech-item">
+      <div style="font-size: 36px;">🔋</div>
+      <h4>7-Day Battery</h4>
+      <p>Extended battery life with wireless charging capability</p>
+    </div>
+  </div>
+</section>
+
+<!-- Use Cases -->
+<section>
+  <h2>Who Benefits from Y-Safety?</h2>
+  <p class="section-subtitle">Protection for those who need it&nbsp;most</p>
+  
+  <div class="use-cases-grid">
+    <div class="use-case">
+      <h4>👴 Elderly Care</h4>
+      <p>Peace of mind for aging parents living independently. Detect falls, heart issues, and other emergencies automatically.</p>
+    </div>
+    
+    <div class="use-case">
+      <h4>🏃 Athletes</h4>
+      <p>Monitor performance metrics and detect dangerous overexertion during training or competition.</p>
+    </div>
+    
+    <div class="use-case">
+      <h4>❤️ Cardiac Patients</h4>
+      <p>Continuous monitoring for individuals with heart conditions, providing early warning of cardiac events.</p>
+    </div>
+    
+    <div class="use-case">
+      <h4>🏔️ Solo Adventurers</h4>
+      <p>Essential safety net for hikers, climbers, and outdoor enthusiasts exploring remote areas alone.</p>
+    </div>
+    
+    <div class="use-case">
+      <h4>👷 High-Risk Workers</h4>
+      <p>Protect employees in dangerous environments with real-time health and safety monitoring.</p>
+    </div>
+    
+    <div class="use-case">
+      <h4>🧒 Special Needs</h4>
+      <p>Monitor children or adults with medical conditions requiring constant supervision and quick response.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Section -->
+<section id="pricing">
+  <h2>Simple, Transparent Pricing</h2>
+  <p class="section-subtitle">Protect yourself and your loved ones for less than $0.50 a&nbsp;day</p>
+  
+  <div class="pricing-grid">
+    <div class="pricing-card">
+      <div class="pricing-badge">Regular Price</div>
+      <div class="pricing-amount">
+        <span class="currency">$</span>
+        <span class="price">199</span>
+      </div>
+      <div class="pricing-period">one-time purchase</div>
+      <ul class="pricing-features">
+        <li>✓ Complete hardware device</li>
+        <li>✓ Lifetime software updates</li>
+        <li>✓ 24/7 monitoring service</li>
+        <li>✓ Emergency response system</li>
+        <li>✓ 1-year warranty included</li>
+      </ul>
+      <a href="#contact" class="btn btn-secondary pricing-btn">Order Now</a>
+    </div>
+    
+    <div class="pricing-card pricing-featured">
+      <div class="pricing-badge featured">Early Bird Special</div>
+      <div class="pricing-amount">
+        <span class="currency">$</span>
+        <span class="price">149</span>
+      </div>
+      <div class="pricing-period">pre-order price</div>
+      <div class="pricing-savings">Save $50 • Limited Time</div>
+      <ul class="pricing-features">
+        <li>✓ Complete hardware device</li>
+        <li>✓ Lifetime software updates</li>
+        <li>✓ 24/7 monitoring service</li>
+        <li>✓ Emergency response system</li>
+        <li>✓ 2-year warranty included</li>
+        <li>✓ Priority shipping</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary pricing-btn">Pre-Order Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+  <h2>Get Started with Y-Safety</h2>
+  <p class="section-subtitle">Join our beta program or reach out to learn&nbsp;more</p>
+  
+  <form class="contact-form" id="contactForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <select required>
+      <option value="">I am a...</option>
+      <option value="user">Potential User</option>
+      <option value="investor">Investor</option>
+      <option value="admission">College Admission Officer</option>
+      <option value="partner">Potential Partner</option>
+      <option value="other">Other</option>
+    </select>
+    <textarea placeholder="Tell us about your interest in Y-Safety..." required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2024 Y-Safety. All rights reserved.</p>
+  <p>Built with innovation and care | <a href="#contact">Contact Us</a></p>
+</footer>
+
+<!-- Alert Modal -->
+<div class="modal" id="alertModal">
+  <div class="modal-content">
+    <h3>⚠️ Safety Alert</h3>
+    <p id="alertText">Unsafe condition detected. Emergency services will be contacted.</p>
+    <div id="countdown" class="countdown"></div>
+    <div class="modal-buttons">
+      <button class="btn-cancel" id="cancelBtn">I'm Safe - Cancel Alert</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let timer = null;
+let secondsLeft = 10;
+
+// Mobile menu toggle
+document.getElementById('menuToggle').addEventListener('click', function() {
+  const navLinks = document.getElementById('navLinks');
+  navLinks.classList.toggle('active');
+});
+
+// Close mobile menu when clicking a link
+document.querySelectorAll('.nav-links a').forEach(function(link) {
+  link.addEventListener('click', function() {
+    document.getElementById('navLinks').classList.remove('active');
+  });
+});
+
+// Contact form submission
+document.getElementById('contactForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  alert('Thank you for your interest! We will be in touch soon.');
+  this.reset();
+});
+
+// Prototype buttons
+document.getElementById('evalBtn').addEventListener('click', function() {
+  evaluate();
+});
+
+document.getElementById('resetBtn').addEventListener('click', function() {
+  reset();
+});
+
+document.getElementById('cancelBtn').addEventListener('click', function() {
+  cancelAlert();
+});
+
+// Close modal with ESC key
+document.addEventListener('keydown', function(event) {
+  if (event.key === 'Escape') {
+    cancelAlert();
+  }
+});
+
+function evaluate() {
+  let score = 0;
+  let reasons = [];
+
+  const hr = parseInt(document.getElementById('hr').value) || 0;
+  const temp = parseFloat(document.getElementById('temp').value) || 0;
+  const motion = parseInt(document.getElementById('motion').value) || 0;
+  const time = parseInt(document.getElementById('time').value) || 0;
+  const alone = document.getElementById('alone').value;
+
+  if (hr > 120 || hr < 45) {
+    score += 30;
+    reasons.push('Abnormal heart rate: ' + hr + ' bpm');
+  }
+
+  if (temp > 38 || temp < 35) {
+    score += 25;
+    reasons.push('Abnormal temperature: ' + temp + '°C');
+  }
+
+  if (motion > 7) {
+    score += 15;
+    reasons.push('High motion intensity: ' + motion + '/10');
+  }
+
+  if (time < 5 || time > 22) {
+    score += 10;
+    reasons.push('Unusual time: ' + time + ':00');
+  }
+
+  if (alone === 'yes') {
+    score += 20;
+    reasons.push('User is alone - increased risk');
+  }
+
+  document.getElementById('score').textContent = 'Risk Score: ' + score + ' / 100';
+
+  const list = document.getElementById('reasons');
+  list.innerHTML = '';
+  
+  if (reasons.length === 0) {
+    const li = document.createElement('li');
+    li.textContent = 'All parameters within normal range ✓';
+    list.appendChild(li);
+  } else {
+    reasons.forEach(function(r) {
+      const li = document.createElement('li');
+      li.textContent = r;
+      list.appendChild(li);
+    });
+  }
+
+  if (score >= 30) {
+    document.getElementById('status').textContent = '⚠️ ALERT';
+    document.getElementById('status').className = 'status alert';
+    startEscalation();
+  } else {
+    document.getElementById('status').textContent = '✓ NORMAL';
+    document.getElementById('status').className = 'status normal';
+    stopEscalation();
+  }
+}
+
+function startEscalation() {
+  if (timer) clearInterval(timer);
+  secondsLeft = 10;
+  document.getElementById('alertModal').style.display = 'flex';
+  updateCountdown();
+
+  timer = setInterval(function() {
+    secondsLeft--;
+    updateCountdown();
+    if (secondsLeft <= 0) {
+      clearInterval(timer);
+      timer = null;
+      document.getElementById('alertModal').style.display = 'none';
+      alert('Emergency services have been contacted.');
+    }
+  }, 1000);
+}
+
+function stopEscalation() {
+  if (timer) {
+    clearInterval(timer);
+    timer = null;
+  }
+  document.getElementById('alertModal').style.display = 'none';
+}
+
+function cancelAlert() {
+  stopEscalation();
+  alert('Alert cancelled. Stay safe!');
+}
+
+function updateCountdown() {
+  document.getElementById('countdown').textContent = 'Emergency services will be contacted in ' + secondsLeft + ' seconds...';
+}
+
+function reset() {
+  document.getElementById('hr').value = '84';
+  document.getElementById('temp').value = '37.0';
+  document.getElementById('motion').value = '2';
+  document.getElementById('time').value = '14';
+  document.getElementById('alone').value = 'no';
+  document.getElementById('status').textContent = 'AWAITING DATA';
+  document.getElementById('status').className = 'status normal';
+  document.getElementById('score').textContent = 'Risk Score: — / 100';
+  document.getElementById('reasons').innerHTML = '<li>Click "Detect & Evaluate" to begin analysis</li>';
+  stopEscalation();
+}
+</script>
+<script src="script.js"></script>
+</body>
+</html>
